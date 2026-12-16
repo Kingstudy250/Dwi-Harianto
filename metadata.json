@@ -1,0 +1,8 @@
+{
+  "name": "Remix NUSANTARA-EDUSYNC",
+  "description": "Cyber-Physical Ecosystem dengan Zero-Burnout Assessment dan Merit-Based Professional Recognition Berbasis Multimodal AI, Smart Classroom IoT, Big Data, dan Blockchain untuk Akselerasi Kompetensi Pedagogik Guru Sekolah Dasar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
