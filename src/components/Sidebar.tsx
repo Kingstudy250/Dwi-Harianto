@@ -41,11 +41,10 @@ export const Sidebar: React.FC<SidebarProps> = ({
     <div className="flex h-full flex-col border-r border-black/[0.08] bg-white text-[#1D1D1F]">
       <div className="flex items-center justify-between border-b border-black/[0.08] px-4 py-4">
         <div className="flex items-center gap-3 min-w-0">
-          <BrandLogo
-            logoUrl={profile.logoUrl}
-            size="md"
-            alt={`Logo ${profile.school}`}
-          />
+         <BrandLogo
+  size="md"
+  alt={`Logo ${profile.school}`}
+/>
           <div className="min-w-0">
             <div className="font-display text-[17px] font-semibold tracking-tight text-[#1D1D1F] truncate">
               NUSANTARA-EDUSYNC
