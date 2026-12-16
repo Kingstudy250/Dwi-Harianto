@@ -10,14 +10,15 @@ import {
   TeacherProfile,
 } from '../types/edusync';
 
-export const TEACHER_AVATAR_URL = '/src/assets/images/avatar_guru_sari_1796392788740.jpg';
-export const SMART_CLASSROOM_IMAGE_URL = '/src/assets/images/smart_classroom_sd_1796392788346.jpg';
-export const STEP_CLASSROOM_IMAGE_URL = '/src/assets/images/step_classroom_photo_1796883576295.jpg';
-export const STEP_ASSESSMENT_IMAGE_URL = '/src/assets/images/step_assessment_scan_1796883575175.jpg';
-export const STEP_WALLET_IMAGE_URL = '/src/assets/images/step_merit_wallet_1796883575677.jpg';
-export const BEFORE_OVERTIME_IMAGE_URL = '/src/assets/images/before_night_overtime_1796883576033.jpg';
-export const AFTER_CALM_IMAGE_URL = '/src/assets/images/after_calm_teacher_1796883574008.jpg';
-export const POA_CREST_IMAGE_URL = '/src/assets/images/poa_crest_emblem_1796883575176.jpg';
+export const TEACHER_AVATAR_URL = `${import.meta.env.BASE_URL}src/assets/images/avatar_guru_sari_1796392788740.jpg`;
+export const SMART_CLASSROOM_IMAGE_URL = `${import.meta.env.BASE_URL}src/assets/images/smart_classroom_sd_1796392788346.jpg`;
+export const STEP_CLASSROOM_IMAGE_URL = `${import.meta.env.BASE_URL}src/assets/images/step_classroom_photo_1796883576295.jpg`;
+export const STEP_ASSESSMENT_IMAGE_URL = `${import.meta.env.BASE_URL}src/assets/images/step_assessment_scan_1796883575175.jpg`;
+export const STEP_WALLET_IMAGE_URL = `${import.meta.env.BASE_URL}src/assets/images/step_merit_wallet_1796883575677.jpg`;
+export const BEFORE_OVERTIME_IMAGE_URL = `${import.meta.env.BASE_URL}src/assets/images/before_night_overtime_1796883576033.jpg`;
+export const AFTER_CALM_IMAGE_URL = `${import.meta.env.BASE_URL}src/assets/images/after_calm_teacher_1796883574008.jpg`;
+export const POA_CREST_IMAGE_URL = `${import.meta.env.BASE_URL}src/assets/images/poa_crest_emblem_1796883575176.jpg`;
+
 
 export const INITIAL_TEACHER_PROFILE: TeacherProfile = {
   name: 'Ibu Sari Wulandari, S.Pd.',
