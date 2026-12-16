@@ -1,3 +1,4 @@
+
 import React, { useState } from 'react';
 import { NavSection } from '../types/edusync';
 
@@ -8,14 +9,14 @@ interface NavSectionIconProps {
 }
 
 export const NAV_ICON_URLS: Record<NavSection, string> = {
-  dashboard: '/assets/icons/nav-dashboard.png?v=2',
-  'smart-classroom': '/assets/icons/nav-smart-classroom.png?v=2',
-  assessment: '/assets/icons/nav-assessment.png?v=2',
-  'wallet-merit': '/assets/icons/nav-wallet-merit.png?v=2',
-  'big-data': '/assets/icons/nav-big-data.png?v=2',
-  pedagogy: '/assets/icons/nav-pedagogy.png?v=2',
-  ledger: '/assets/icons/nav-ledger.png?v=2',
-  settings: '/assets/icons/nav-settings.png?v=2',
+  dashboard: `${import.meta.env.BASE_URL}assets/icons/nav-dashboard.png?v=2`,
+  'smart-classroom': `${import.meta.env.BASE_URL}assets/icons/nav-smart-classroom.png?v=2`,
+  assessment: `${import.meta.env.BASE_URL}assets/icons/nav-assessment.png?v=2`,
+  'wallet-merit': `${import.meta.env.BASE_URL}assets/icons/nav-wallet-merit.png?v=2`,
+  'big-data': `${import.meta.env.BASE_URL}assets/icons/nav-big-data.png?v=2`,
+  pedagogy: `${import.meta.env.BASE_URL}assets/icons/nav-pedagogy.png?v=2`,
+  ledger: `${import.meta.env.BASE_URL}assets/icons/nav-ledger.png?v=2`,
+  settings: `${import.meta.env.BASE_URL}assets/icons/nav-settings.png?v=2`,
 };
 
 export const NavSectionIcon: React.FC<NavSectionIconProps> = ({
@@ -39,6 +40,7 @@ export const NavSectionIcon: React.FC<NavSectionIconProps> = ({
   }
 
   const stroke = active ? '#E3C992' : '#31473E';
+
   return (
     <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden="true">
       <rect x="4" y="4" width="16" height="16" rx="4" stroke={stroke} strokeWidth="1.75" />
